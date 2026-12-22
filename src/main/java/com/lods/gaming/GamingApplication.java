@@ -8,7 +8,6 @@ public class GamingApplication {
 
     static void main(String[] args) {
         SpringApplication.run(GamingApplication.class, args);
-        System.out.println("========================= Gaming Init Done =========================");
     }
 
 }

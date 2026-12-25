@@ -10,7 +10,7 @@
     </parent>
 
     <artifactId>ms-module-gaming</artifactId>
-    <name>MathStreak Gaming Module</name>
+    <name>ms-module-gaming</name>
     <description>Gaming service for MathStreak</description>
 
     <dependencies>

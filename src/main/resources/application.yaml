@@ -1,3 +1,21 @@
+server:
+  port: 10103
+
 spring:
   application:
     name: ms-module-gaming
+
+  config:
+    import:
+      - optional:nacos:ms-common.yaml?group=DEFAULT_GROUP&refreshEnabled=true
+      - optional:nacos:ms-module-draw.yaml?group=DEFAULT_GROUP&refreshEnabled=true
+
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:28848
+      username: nacos
+      password: 7891919
+      discovery:
+        namespace: MathStreak
+      config:
+        namespace: MathStreak
